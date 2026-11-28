@@ -1,6 +1,32 @@
 {
   "builds": [
     {
+      "id": "2026-11-28 2b4b9b82",
+      "label": "2026-11-28 2b4b9b82",
+      "date": "2026-11-28",
+      "notes": "• Raticate Overworld Added\n• joey challenge, Text Fixes\n• Swath of Fixes + Nightly Fixes\n• More nightly fixes",
+      "testing": "",
+      "save": {
+        "schema": 27,
+        "rom_sha256": "d5e55619865555a0da73c33ce3eb02df61fe0537c37a9d125052f0a0d9217483",
+        "converter": "save/save-convert-edf5317ec33f.js",
+        "converter_sha256": "edf5317ec33f28e8b0b39c97b241a89ea58560c2578c11ba265c1299d39fc562",
+        "compatibility": "unverified"
+      },
+      "patches": [
+        {
+          "game": "red",
+          "file": "patches/RedRogue_2026-11-28_2b4b9b82_red_ef4bee39.bps",
+          "crc32": "9f7fdd53"
+        },
+        {
+          "game": "blue",
+          "file": "patches/RedRogue_2026-11-28_2b4b9b82_blue_aa334313.bps",
+          "crc32": "d6da8a1a"
+        }
+      ]
+    },
+    {
       "id": "2026-11-27 1d5b8552",
       "label": "2026-11-27 1d5b8552",
       "date": "2026-11-27",
