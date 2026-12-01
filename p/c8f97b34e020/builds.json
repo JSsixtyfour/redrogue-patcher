@@ -1,6 +1,32 @@
 {
   "builds": [
     {
+      "id": "2026-12-01 1c676601",
+      "label": "2026-12-01 1c676601",
+      "date": "2026-12-01",
+      "notes": "• Juggler Back Sprite, Effect moves now say \"missed\"\n• Text Fixes, With Challenge Completion Text, Staggering Blows Fix\n• Nightly Fixes, Text Fixes, Dig/Fly Switchout Fallback AI\n• Jr. Trainer Fix\n• Pika Cup Update\n• Music Import System\n• You know them, you love them, Nightly Fixes\n• Blind Challenge Added\n• Rattata overworld\n• minor test tweaks\n• Credits Update\n• schema fix\n• Detox Testing Issue fixed",
+      "testing": "",
+      "save": {
+        "schema": 27,
+        "rom_sha256": "dc273f6d27a3e8ab27a0094859778ddab2e6955868c35923057468648c797a0e",
+        "converter": "save/save-convert-edf5317ec33f.js",
+        "converter_sha256": "edf5317ec33f28e8b0b39c97b241a89ea58560c2578c11ba265c1299d39fc562",
+        "compatibility": "unverified"
+      },
+      "patches": [
+        {
+          "game": "red",
+          "file": "patches/RedRogue_2026-12-01_1c676601_red_00772d4c.bps",
+          "crc32": "9f7fdd53"
+        },
+        {
+          "game": "blue",
+          "file": "patches/RedRogue_2026-12-01_1c676601_blue_cf564feb.bps",
+          "crc32": "d6da8a1a"
+        }
+      ]
+    },
+    {
       "id": "2026-11-28 2b4b9b82",
       "label": "2026-11-28 2b4b9b82",
       "date": "2026-11-28",
