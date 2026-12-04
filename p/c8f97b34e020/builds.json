@@ -1,6 +1,32 @@
 {
   "builds": [
     {
+      "id": "2026-12-03 3aef52ed",
+      "label": "2026-12-03 3aef52ed",
+      "date": "2026-12-03",
+      "notes": "• RENAME added RR-0019 and Music Changes including Game Corner Johto",
+      "testing": "",
+      "save": {
+        "schema": 27,
+        "rom_sha256": "384b784f090f537496cf592630ac1a61565a850bb03e50e40c6d94b1e5eb8787",
+        "converter": "save/save-convert-edf5317ec33f.js",
+        "converter_sha256": "edf5317ec33f28e8b0b39c97b241a89ea58560c2578c11ba265c1299d39fc562",
+        "compatibility": "unverified"
+      },
+      "patches": [
+        {
+          "game": "red",
+          "file": "patches/RedRogue_2026-12-03_3aef52ed_red_af641abb.bps",
+          "crc32": "9f7fdd53"
+        },
+        {
+          "game": "blue",
+          "file": "patches/RedRogue_2026-12-03_3aef52ed_blue_b467c092.bps",
+          "crc32": "d6da8a1a"
+        }
+      ]
+    },
+    {
       "id": "2026-12-01 1c676601",
       "label": "2026-12-01 1c676601",
       "date": "2026-12-01",
