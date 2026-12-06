@@ -1,6 +1,32 @@
 {
   "builds": [
     {
+      "id": "2026-12-06 da44a92c",
+      "label": "2026-12-06 da44a92c",
+      "date": "2026-12-06",
+      "notes": "• Yume Updates, Testing Fixes, Rare Forest Item Glitch Fix, Minor balance fix\n• Yume Update to Vitamin Maximums & CrysAudio Fixes\n• More CrysAudio Tweaks to match vanilla and some test fixes\n• Text Fixes\n• More Text! Post Loss Text Fixes\n• December is for Text Clean Ups\n• Smoke Fix Due to Seed Change\n• TEXT FIXES SEASON\n• Running Wild Area glitch fix, Updated Ho Oh and Mewtwo, Gym Leader Ace change, follower heal fix\n• Bills PC Fix Sprite Glitching\n• Bank Fix\n• Test for Box\n• 2 MiB & Party Menu Sprite Updates\n• Fixed Running Shoes Goof\n• Turn Rewind/Transform Glitch Fix, Item Fallbacks for wild areas, more mon icon work\n• Poke Cup 4-6 update, Level increase normal mode via cap,\n• Testing Fixs/Documentation\n• Very Hard Tweaks, PC Fixes\n• Economy Updates to match goals\n• No one can stop me from updating text\n• There's no place for bad punctuation here\n• Smoke Fixes autoplay\n• Clarity Challenges\n• Logo Added\n• Nightly Updates in the Face of Inconclusive Endless Results\n…and 1 more",
+      "testing": "",
+      "save": {
+        "schema": 27,
+        "rom_sha256": "8eb0311365b10a07518b30ae064345e4065c1c21e9131ad956510f2a5cc35bff",
+        "converter": "save/save-convert-edf5317ec33f.js",
+        "converter_sha256": "edf5317ec33f28e8b0b39c97b241a89ea58560c2578c11ba265c1299d39fc562",
+        "compatibility": "unverified"
+      },
+      "patches": [
+        {
+          "game": "red",
+          "file": "patches/RedRogue_2026-12-06_da44a92c_red_b7b10dbc.bps",
+          "crc32": "9f7fdd53"
+        },
+        {
+          "game": "blue",
+          "file": "patches/RedRogue_2026-12-06_da44a92c_blue_0fe9047e.bps",
+          "crc32": "d6da8a1a"
+        }
+      ]
+    },
+    {
       "id": "2026-12-03 3aef52ed",
       "label": "2026-12-03 3aef52ed",
       "date": "2026-12-03",
