@@ -1,6 +1,32 @@
 {
   "builds": [
     {
+      "id": "2026-12-06 4dcc2fef",
+      "label": "2026-12-06 4dcc2fef",
+      "date": "2026-12-06",
+      "notes": "• Porygon, star of the show.\n• Minor Comments\n• Testing Fixes\n• PsychicB and audit changes\n• SailorB and PokemaniacB, Psyduck Facility Spawn Placement Tweak, Title Screen Character Swap, Forest House Fallback, Titlle Screen Efficiency Boosts\n• Create sailorb.png\n• More test fixes\n• Update audit_cave_generic_trainer.py\n• Release Patch Check",
+      "testing": "",
+      "save": {
+        "schema": 27,
+        "rom_sha256": "10002e6aad8c0bd8795de12148e660273a4299aed25bcdd5eee5d64c31538d75",
+        "converter": "save/save-convert-edf5317ec33f.js",
+        "converter_sha256": "edf5317ec33f28e8b0b39c97b241a89ea58560c2578c11ba265c1299d39fc562",
+        "compatibility": "unverified"
+      },
+      "patches": [
+        {
+          "game": "red",
+          "file": "patches/RedRogue_2026-12-06_4dcc2fef_red_f171e76d.bps",
+          "crc32": "9f7fdd53"
+        },
+        {
+          "game": "blue",
+          "file": "patches/RedRogue_2026-12-06_4dcc2fef_blue_b64d9f55.bps",
+          "crc32": "d6da8a1a"
+        }
+      ]
+    },
+    {
       "id": "2026-12-06 da44a92c",
       "label": "2026-12-06 da44a92c",
       "date": "2026-12-06",
