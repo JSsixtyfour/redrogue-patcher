@@ -40,6 +40,20 @@
 	<script type="text/javascript">
 		// builds.json is written by the playtest bot: newest build first.
 		function text(id, value) { document.getElementById(id).textContent = value || ''; }
+
+		// Counts each successful patch on a free public counter (abacus.jasoncameron.dev: no
+		// sign-up, no cookies, only the counter name is sent). One counter per page, version and
+		// game; tools/patch_counts.py in the Red Rogue repo reads them, and must build the same
+		// names. A failed count never affects patching.
+		const COUNT_URL = 'https://abacus.jasoncameron.dev/hit/redrogue-patch-counts/';
+		function countName(page, version, game) {
+			return (page + '.' + version + '.' + (game || 'any')).replace(/[^A-Za-z0-9_.-]/g, '_').slice(0, 64);
+		}
+		function countPatch(name) {
+			try {
+				fetch(COUNT_URL + name, { mode: 'cors', keepalive: true, cache: 'no-store' }).catch(function () { });
+			} catch (err) { }
+		}
 		function fail(message) { text('status', message); }
 
 		function listBuilds(builds, current) {
@@ -98,7 +112,9 @@
 					outputExtension: 'gbc'
 				};
 			};
+			let chosen = patches[0];
 			const choose = function (p) {
+				chosen = p;
 				text('rom-game', GAMES[p.game] ? GAMES[p.game].name : 'Pokémon Red or Blue (US/Europe)');
 				for (const button of document.querySelectorAll('#game-picker button'))
 					button.setAttribute('aria-pressed', button.dataset.game === p.game);
@@ -125,7 +141,8 @@
 			RomPatcherWeb.initialize({
 				language: 'en',
 				requireValidation: true, // only the unmodified ROM the patch was made from is accepted
-				allowDropFiles: true
+				allowDropFiles: true,
+				onpatch: function () { countPatch(countName('test', build.id, chosen.game)); }
 			}, patchInfo(patches[0]));
 		}
 
