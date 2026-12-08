@@ -1,6 +1,32 @@
 {
   "builds": [
     {
+      "id": "2026-12-07 201e5057",
+      "label": "2026-12-07 201e5057",
+      "date": "2026-12-07",
+      "notes": "• Public Patch Page, Prime Cup 1-3 Added and made final band\n• Prime Cup Set as Band 5\n• Public Patch Page Changes\n• Tooling/Autoplay Fixes\n• Sandshrew Line Overworld import\n• follower updates\n• Politically Correct Sandshrew (Pokemon Yellow Version) and Charizard from GSC\n• Charizard and Clefairy",
+      "testing": "",
+      "save": {
+        "schema": 27,
+        "rom_sha256": "a9d4ab89edc72c620ec67b66b9dc5ed3618c745b1676ba95b2bd977afc824815",
+        "converter": "save/save-convert-edf5317ec33f.js",
+        "converter_sha256": "edf5317ec33f28e8b0b39c97b241a89ea58560c2578c11ba265c1299d39fc562",
+        "compatibility": "unverified"
+      },
+      "patches": [
+        {
+          "game": "red",
+          "file": "patches/RedRogue_2026-12-07_201e5057_red_f81124c7.bps",
+          "crc32": "9f7fdd53"
+        },
+        {
+          "game": "blue",
+          "file": "patches/RedRogue_2026-12-07_201e5057_blue_5848b3fb.bps",
+          "crc32": "d6da8a1a"
+        }
+      ]
+    },
+    {
       "id": "2026-12-06 4dcc2fef",
       "label": "2026-12-06 4dcc2fef",
       "date": "2026-12-06",
