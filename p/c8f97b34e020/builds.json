@@ -1,6 +1,32 @@
 {
   "builds": [
     {
+      "id": "2026-12-08 470589d7",
+      "label": "2026-12-08 470589d7",
+      "date": "2026-12-08",
+      "notes": "• Rocker\n• Magikarp Splash, Lobby Sprite Fix\n• Test Fixes Due to Lobby Loading Updates",
+      "testing": "",
+      "save": {
+        "schema": 27,
+        "rom_sha256": "72388d299898400ae854f6ffda95223ce246f454ab4a2e58b4dcdc15bd860104",
+        "converter": "save/save-convert-edf5317ec33f.js",
+        "converter_sha256": "edf5317ec33f28e8b0b39c97b241a89ea58560c2578c11ba265c1299d39fc562",
+        "compatibility": "unverified"
+      },
+      "patches": [
+        {
+          "game": "red",
+          "file": "patches/RedRogue_2026-12-08_470589d7_red_d4c19e03.bps",
+          "crc32": "9f7fdd53"
+        },
+        {
+          "game": "blue",
+          "file": "patches/RedRogue_2026-12-08_470589d7_blue_a9cbbeaa.bps",
+          "crc32": "d6da8a1a"
+        }
+      ]
+    },
+    {
       "id": "2026-12-07 201e5057",
       "label": "2026-12-07 201e5057",
       "date": "2026-12-07",
