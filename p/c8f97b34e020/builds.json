@@ -1,6 +1,32 @@
 {
   "builds": [
     {
+      "id": "2026-12-09 44e2da26",
+      "label": "2026-12-09 44e2da26",
+      "date": "2026-12-09",
+      "notes": "• Trainer Sight CPU usage reduction\n• PrepareOAM Revamp and Some Testing Changes\n• Smoke Fix for OAM Changes\n• Bank Movement is Object Hidden\n• CPUspeed called less\n• Vblank screen refresh redundancies removed\n• Generic Sprite takeover\n• Dragonair, Magikarp, No Flipping OW SPrite option,\n• channelerb",
+      "testing": "",
+      "save": {
+        "schema": 27,
+        "rom_sha256": "edce0f9489fb6cf2524a7192ed2ccc7e9b69cc275c366a13d65084aa4ed6ff94",
+        "converter": "save/save-convert-edf5317ec33f.js",
+        "converter_sha256": "edf5317ec33f28e8b0b39c97b241a89ea58560c2578c11ba265c1299d39fc562",
+        "compatibility": "unverified"
+      },
+      "patches": [
+        {
+          "game": "red",
+          "file": "patches/RedRogue_2026-12-09_44e2da26_red_cc8bc5b7.bps",
+          "crc32": "9f7fdd53"
+        },
+        {
+          "game": "blue",
+          "file": "patches/RedRogue_2026-12-09_44e2da26_blue_408eea84.bps",
+          "crc32": "d6da8a1a"
+        }
+      ]
+    },
+    {
       "id": "2026-12-08 470589d7",
       "label": "2026-12-08 470589d7",
       "date": "2026-12-08",
