@@ -1,6 +1,32 @@
 {
   "builds": [
     {
+      "id": "2026-12-11 ab82d6eb",
+      "label": "2026-12-11 ab82d6eb",
+      "date": "2026-12-11",
+      "notes": "• HRAM promotions small cpu gain\n• Healing Glitch Followup 89 possibly\n• TM Rarity Revamp + Type Chart Lookup Table Efficiency Gain\n• Wild Battle Reduction, Poke Cup 1-3 added and wired, B1F Sign Fix, KOICHI fix",
+      "testing": "",
+      "save": {
+        "schema": 27,
+        "rom_sha256": "cb5e685ed2af99d656a22fdc9f3814cb0db3804976fe53dccce6ca885dcebca4",
+        "converter": "save/save-convert-edf5317ec33f.js",
+        "converter_sha256": "edf5317ec33f28e8b0b39c97b241a89ea58560c2578c11ba265c1299d39fc562",
+        "compatibility": "unverified"
+      },
+      "patches": [
+        {
+          "game": "red",
+          "file": "patches/RedRogue_2026-12-11_ab82d6eb_red_bde713cd.bps",
+          "crc32": "9f7fdd53"
+        },
+        {
+          "game": "blue",
+          "file": "patches/RedRogue_2026-12-11_ab82d6eb_blue_6db6fc35.bps",
+          "crc32": "d6da8a1a"
+        }
+      ]
+    },
+    {
       "id": "2026-12-09 44e2da26",
       "label": "2026-12-09 44e2da26",
       "date": "2026-12-09",
