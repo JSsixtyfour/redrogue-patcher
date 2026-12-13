@@ -1,6 +1,32 @@
 {
   "builds": [
     {
+      "id": "2026-12-12 3dcaac80",
+      "label": "2026-12-12 3dcaac80",
+      "date": "2026-12-12",
+      "notes": "• Supernerd, minor learnset tweaks for generation purposes\n• Turn Rewind Count Fix\n• More Ramp Tweaks\n• Small Nightly Fix\n• RR-0052 badge color fix, RR-0051 closed exit fix second floor, balancing changes Curve H\n• audit fix for curve\n• lass and burglar b added, juggler updated\n• Update layout.link\n• Update release.py",
+      "testing": "",
+      "save": {
+        "schema": 27,
+        "rom_sha256": "591dda6226ab26498f11c3ae412601a4952118291f3548fdc8c36f7c68c46e21",
+        "converter": "save/save-convert-edf5317ec33f.js",
+        "converter_sha256": "edf5317ec33f28e8b0b39c97b241a89ea58560c2578c11ba265c1299d39fc562",
+        "compatibility": "unverified"
+      },
+      "patches": [
+        {
+          "game": "red",
+          "file": "patches/RedRogue_2026-12-12_3dcaac80_red_7712ddc5.bps",
+          "crc32": "9f7fdd53"
+        },
+        {
+          "game": "blue",
+          "file": "patches/RedRogue_2026-12-12_3dcaac80_blue_f3c084fa.bps",
+          "crc32": "d6da8a1a"
+        }
+      ]
+    },
+    {
       "id": "2026-12-11 ab82d6eb",
       "label": "2026-12-11 ab82d6eb",
       "date": "2026-12-11",
