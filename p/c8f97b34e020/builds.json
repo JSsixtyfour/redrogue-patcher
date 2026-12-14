@@ -1,6 +1,32 @@
 {
   "builds": [
     {
+      "id": "2026-12-13 df37140a",
+      "label": "2026-12-13 df37140a",
+      "date": "2026-12-13",
+      "notes": "• Cemetery Wild Rate lowered, small increase to calmed amount, calmed message fix, charmeleon moveset tweaks, trader sprite flicker fix, intro b1f walk in fix, set badge fix, flee gap after faint fixed\n• Curve H Followups. Moveset Purgatory Fixes\n• Curve H Follow ups 2\n• More Moveset Purgatory Fixes, More adjustments due to moveset changes, more Curve H Followups, Gym AI Fix\n• Part B Model Updates, Rare Pokemon, moveset stretching\n• Cup Lass Added, Difficulty Modeling Improved\n• Cup Lass Part II, Balance Model Improvements, Self Destruct Changes, Sleep Move Updates\n• Providing Wild Area Boss with AI, Cup Lass III\n• Smoke Fixes",
+      "testing": "",
+      "save": {
+        "schema": 27,
+        "rom_sha256": "6dbc67994cb340c11ea02f4e3c481937e3cd5e6a72b2638280b541c876f7d350",
+        "converter": "save/save-convert-edf5317ec33f.js",
+        "converter_sha256": "edf5317ec33f28e8b0b39c97b241a89ea58560c2578c11ba265c1299d39fc562",
+        "compatibility": "unverified"
+      },
+      "patches": [
+        {
+          "game": "red",
+          "file": "patches/RedRogue_2026-12-13_df37140a_red_756af711.bps",
+          "crc32": "9f7fdd53"
+        },
+        {
+          "game": "blue",
+          "file": "patches/RedRogue_2026-12-13_df37140a_blue_6488a9c6.bps",
+          "crc32": "d6da8a1a"
+        }
+      ]
+    },
+    {
       "id": "2026-12-12 3dcaac80",
       "label": "2026-12-12 3dcaac80",
       "date": "2026-12-12",
