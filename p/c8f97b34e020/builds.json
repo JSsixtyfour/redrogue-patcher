@@ -1,6 +1,32 @@
 {
   "builds": [
     {
+      "id": "2026-12-15 cd72927a",
+      "label": "2026-12-15 cd72927a",
+      "date": "2026-12-15",
+      "notes": "• Porygon Updated, Raichu added\n• OW scyther, muk, grimer, exeggutor, eevee\n• Evolution Stone Price Increase, Fix Giovanni Line\n• SUggested Names Changes\n• Generic Canid/Feline OW\n• Cup Lass added to Cemetery and Forest, duplicate pokemon fix, OW2 sprites added\n• red and green rivals Part 1, Text Updates, KO Defiance Buff\n• RR-0054 and RR-0055, credit exchange menu fixes, status moves text fix, Phase 2 Red/Green\n• Cup Lass Tweaks, Red/Green Phase 3\n• Phase 4 Red/Green Champions\n• Red & Green added to balance system\n• Moveset Modifications to include more sets\n• More Movesets revived, Octave Music Updates, Text\n• More Moveset Tweaks, Gym 2 has 3 pokemon",
+      "testing": "",
+      "save": {
+        "schema": 28,
+        "rom_sha256": "3e53a62324769d83d49f3ccd62920b0ffbe96262ad6732e01195d2eddbdb1702",
+        "converter": "save/save-convert-680471134990.js",
+        "converter_sha256": "680471134990007765024590f3dbd4d67a5e053d7c8ec8303f76a74b978ee004",
+        "compatibility": "unverified"
+      },
+      "patches": [
+        {
+          "game": "red",
+          "file": "patches/RedRogue_2026-12-15_cd72927a_red_2a6a24d9.bps",
+          "crc32": "9f7fdd53"
+        },
+        {
+          "game": "blue",
+          "file": "patches/RedRogue_2026-12-15_cd72927a_blue_d574f592.bps",
+          "crc32": "d6da8a1a"
+        }
+      ]
+    },
+    {
       "id": "2026-12-13 df37140a",
       "label": "2026-12-13 df37140a",
       "date": "2026-12-13",
