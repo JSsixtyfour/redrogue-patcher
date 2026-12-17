@@ -1,6 +1,32 @@
 {
   "builds": [
     {
+      "id": "2026-12-16 c2b169a5",
+      "label": "2026-12-16 c2b169a5",
+      "date": "2026-12-16",
+      "notes": "• outdated test\n• Nightly compression\n• Adding Ghost, Hypno, Lickitung, Establish Ghost Clause\n• Follower Overhaul\n• Colors applied to other Pokemon\n• Prime Cup and Poke Cup Updates\n• testing fix, facility\n• More test gaps\n• Nightly and Smoke Test Updates",
+      "testing": "",
+      "save": {
+        "schema": 28,
+        "rom_sha256": "495951b64fe3911c9b7f8c8bdaa2570dc06cf952b80295d37bd3eab0b860bb64",
+        "converter": "save/save-convert-680471134990.js",
+        "converter_sha256": "680471134990007765024590f3dbd4d67a5e053d7c8ec8303f76a74b978ee004",
+        "compatibility": "unverified"
+      },
+      "patches": [
+        {
+          "game": "red",
+          "file": "patches/RedRogue_2026-12-16_c2b169a5_red_9a4a00b0.bps",
+          "crc32": "9f7fdd53"
+        },
+        {
+          "game": "blue",
+          "file": "patches/RedRogue_2026-12-16_c2b169a5_blue_9b5b6712.bps",
+          "crc32": "d6da8a1a"
+        }
+      ]
+    },
+    {
       "id": "2026-12-15 cd72927a",
       "label": "2026-12-15 cd72927a",
       "date": "2026-12-15",
