@@ -1,6 +1,32 @@
 {
   "builds": [
     {
+      "id": "2026-12-18 6e03cfb5",
+      "label": "2026-12-18 6e03cfb5",
+      "date": "2026-12-18",
+      "notes": "• Autoplay Updates, Fade Speed Increase, Fusion Fixes for Moves, Fix to Forest Item Check\n• Room Decor Updates, Toxic/KO Defiance Issues\n• Fusion Fixes and Some Tests\n• Chansey, Shuckle, Mew, Jigglypuff Sprite updates\n• Room Vendor keeps your spot\n• GSC Leader Sprite Update\n• Balance Changes for Minibosses\n• rare cave blockage, lightball\n• smoke test fixes procedural\n• Changed Biker Sprite, Gave Selling Screen Arrows, Text\n• Dolls renamed. Snorlax Sprite",
+      "testing": "",
+      "save": {
+        "schema": 28,
+        "rom_sha256": "2dbf49d59327ef86e631e8e9dc4d2e75af2db1564eff82e0ed8355a5f615ebdd",
+        "converter": "save/save-convert-680471134990.js",
+        "converter_sha256": "680471134990007765024590f3dbd4d67a5e053d7c8ec8303f76a74b978ee004",
+        "compatibility": "unverified"
+      },
+      "patches": [
+        {
+          "game": "red",
+          "file": "patches/RedRogue_2026-12-18_6e03cfb5_red_c2f93e54.bps",
+          "crc32": "9f7fdd53"
+        },
+        {
+          "game": "blue",
+          "file": "patches/RedRogue_2026-12-18_6e03cfb5_blue_b7f25e58.bps",
+          "crc32": "d6da8a1a"
+        }
+      ]
+    },
+    {
       "id": "2026-12-16 c2b169a5",
       "label": "2026-12-16 c2b169a5",
       "date": "2026-12-16",
