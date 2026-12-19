@@ -1,6 +1,32 @@
 {
   "builds": [
     {
+      "id": "2026-12-19 bb343d7b",
+      "label": "2026-12-19 bb343d7b",
+      "date": "2026-12-19",
+      "notes": "• Lass, Snorlax, Kabtops Sprite Updates\n• get shucked\n• Fix for Rare Warp + Psyduck incident, save speed increase from Yume\n• Save Load Speed Increase, Haunter Overworld\n• left in for smoke test purposes - can be cut in a pinch\n• Cynthia Theme Added and Daycare Bug Fix - Endless",
+      "testing": "",
+      "save": {
+        "schema": 28,
+        "rom_sha256": "0a634968db8c915c738fb9b750fc86698d48c153960a02e9b902b207591467c3",
+        "converter": "save/save-convert-680471134990.js",
+        "converter_sha256": "680471134990007765024590f3dbd4d67a5e053d7c8ec8303f76a74b978ee004",
+        "compatibility": "unverified"
+      },
+      "patches": [
+        {
+          "game": "red",
+          "file": "patches/RedRogue_2026-12-19_bb343d7b_red_df48fdac.bps",
+          "crc32": "9f7fdd53"
+        },
+        {
+          "game": "blue",
+          "file": "patches/RedRogue_2026-12-19_bb343d7b_blue_ec46448c.bps",
+          "crc32": "d6da8a1a"
+        }
+      ]
+    },
+    {
       "id": "2026-12-18 6e03cfb5",
       "label": "2026-12-18 6e03cfb5",
       "date": "2026-12-18",
