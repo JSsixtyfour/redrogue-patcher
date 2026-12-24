@@ -1,6 +1,32 @@
 {
   "builds": [
     {
+      "id": "2026-12-23 7a3fadec",
+      "label": "2026-12-23 7a3fadec",
+      "date": "2026-12-23",
+      "notes": "• Red and Green walk up music fix, cave ladder fix\n• Fix for overlapping ambush + trainer, fix for missing cave deep floor trainer\n• Cynthia Sprites Added, Lass Update\n• cynthia v2\n• Forest Overlap Fix\n• Phase 1 Cynthia + Astronomical Rare Ball Placement Crash Fix\n• Cynthia Phase 2\n• Phase 3\n• Phase 4\n• PHase 5\n• Diglett, Dugtrio, Muk Overworld\n• Cynthia Revisions\n• testing error\n• Weak Move Cap\n• Iga Dojo FIx\n• Rival Starter Pick Update\n• Snorlax Follower Exception Color\n• Fix for Near impossible 99 item issue\n• Credit Update\n• Small Tweaks\n• Small Testing Issues\n• Circle Bois Import\n• all the balls\n• Labels for Info Screen, Smoke Improvements\n• Smoke Builds in WSL for speed\n• Balance Curve I and Sprite Updates\n• Smoke Fixes\n• Github smoke fix\n• Curve I Work and Changes to Slot Machine\n• More reasonable gambling reward\n• Thick Club Cubone Special Treat , Oddish, Bulba, and Cubone Overworld\n• Pokemon Stadium Kids Club Medley\n…and 6 more",
+      "testing": "",
+      "save": {
+        "schema": 29,
+        "rom_sha256": "f25de6aa5f5c6d98583154f385653eb3bd142acf33722bda24ecef742d2c4fdf",
+        "converter": "save/save-convert-c1dc8f6d6877.js",
+        "converter_sha256": "c1dc8f6d687749ee22d1267bf01e4a8ac88dbcaf6a69d59ce009ded25bfc3d58",
+        "compatibility": "unverified"
+      },
+      "patches": [
+        {
+          "game": "red",
+          "file": "patches/RedRogue_2026-12-23_7a3fadec_red_650a02d7.bps",
+          "crc32": "9f7fdd53"
+        },
+        {
+          "game": "blue",
+          "file": "patches/RedRogue_2026-12-23_7a3fadec_blue_39a2949b.bps",
+          "crc32": "d6da8a1a"
+        }
+      ]
+    },
+    {
       "id": "2026-12-19 bb343d7b",
       "label": "2026-12-19 bb343d7b",
       "date": "2026-12-19",
