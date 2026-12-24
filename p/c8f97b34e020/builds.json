@@ -1,6 +1,32 @@
 {
   "builds": [
     {
+      "id": "2026-12-24 f3ad23d3",
+      "label": "2026-12-24 f3ad23d3",
+      "date": "2026-12-24",
+      "notes": "• Nightly Fix, Fix to No Damage Ghosty, No Damage Text, Fix to Recoil on Locked Moves\n• Fixing a T1 Status Use Issue\n• T1 Documentation Update\n• Delibird Overworld for Rare Cave Appearance + Charmander Overworld\n• DPPT gym theme for final trainer tier\n• Pokedex + charmander\n• RR-0059 fix for fuji/oak followers, Dorm Room Doll Fixes, follower palette updates, AI switch assessment change\n• Small Decor Ladder Improvement\n• Walled AI Change",
+      "testing": "",
+      "save": {
+        "schema": 30,
+        "rom_sha256": "bbe142218aeb05bbb940463391ebba94a591a6abcba5d650fbd3f609d30a4a72",
+        "converter": "save/save-convert-2168be45a1c3.js",
+        "converter_sha256": "2168be45a1c36dc543eba0d780e65347dd0d1274519490bd0f915f595dfc19d7",
+        "compatibility": "unverified"
+      },
+      "patches": [
+        {
+          "game": "red",
+          "file": "patches/RedRogue_2026-12-24_f3ad23d3_red_7b61ec50.bps",
+          "crc32": "9f7fdd53"
+        },
+        {
+          "game": "blue",
+          "file": "patches/RedRogue_2026-12-24_f3ad23d3_blue_61143aa4.bps",
+          "crc32": "d6da8a1a"
+        }
+      ]
+    },
+    {
       "id": "2026-12-23 7a3fadec",
       "label": "2026-12-23 7a3fadec",
       "date": "2026-12-23",
