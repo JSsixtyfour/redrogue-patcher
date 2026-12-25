@@ -1,6 +1,32 @@
 {
   "builds": [
     {
+      "id": "2026-12-25 a49d40c9",
+      "label": "2026-12-25 a49d40c9",
+      "date": "2026-12-25",
+      "notes": "• Credit Popup Fix for Double digits\n• play recording updates\n• Random Item Make + Inactive Turn Switch Rules\n• Update BATTLE_CHANGES.md\n• PRevents AI from stupidly thawing Frozen Pokemon",
+      "testing": "",
+      "save": {
+        "schema": 30,
+        "rom_sha256": "dede38db0769bceb0f8e51667706ea57992d86b2626dc4074ae535c03c5a28cb",
+        "converter": "save/save-convert-2168be45a1c3.js",
+        "converter_sha256": "2168be45a1c36dc543eba0d780e65347dd0d1274519490bd0f915f595dfc19d7",
+        "compatibility": "unverified"
+      },
+      "patches": [
+        {
+          "game": "red",
+          "file": "patches/RedRogue_2026-12-25_a49d40c9_red_ce34accf.bps",
+          "crc32": "9f7fdd53"
+        },
+        {
+          "game": "blue",
+          "file": "patches/RedRogue_2026-12-25_a49d40c9_blue_0b3d43c0.bps",
+          "crc32": "d6da8a1a"
+        }
+      ]
+    },
+    {
       "id": "2026-12-24 f3ad23d3",
       "label": "2026-12-24 f3ad23d3",
       "date": "2026-12-24",
