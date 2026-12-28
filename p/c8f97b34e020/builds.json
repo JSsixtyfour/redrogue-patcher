@@ -1,6 +1,32 @@
 {
   "builds": [
     {
+      "id": "2026-12-28 6ea865a2f",
+      "label": "2026-12-28 6ea865a2f",
+      "date": "2026-12-28",
+      "notes": "• Very Narrow Dig/Fly AI tweak\n• SS Anne B1F ball fix and wild area boss attack move fix\n• Bigger Balls\n• Fixed Ladder Subroom issue, Adjusted Wild Area Rates/calming, Mimic Price, Stone Evolve Moves Changes\n• Facility Floor 2 entrance and exit uncarved Pokemaniac gift fix\n• Squirtle Overworld, Nidorino updated\n• Frontier Brain Placeholder, Narrow AI Fixes\n• Minor\n• Pwooper back, Poliwrath, small moveset fix\n• Updated Dolls, Machoke Sprite\n• Pidgeot given walking frames\n• Dex added to party status, move tutor prices adjusted, stat exp increase, balance update for gym 1\n• I felt the stat exp buff was an overcorrection\n• Wobbuffet\n• Psychic Psyduck Fix, Narrow AI Fixes\n• kRAB PEOPLE KRAB PEOPLE\n• Text Fixes, Overworld Pokemon Colors, Test Fixes\n• DPPT Frontier Brain Track Update\n• History Updates\n• Added 2 dolls, Smoke Fixes\n• Reordered Dolls, Text fix\n• Schema Bump\n• farfetch gym removal\n• gengar text change",
+      "testing": "RELEASE CANDIDATE 1",
+      "save": {
+        "schema": 31,
+        "rom_sha256": "67035145fbbe85605c8071bbfc144cc010edec96ca4cf31f2cc89a1f41622f53",
+        "converter": "save/save-convert-70ce7b2c1ddf.js",
+        "converter_sha256": "70ce7b2c1ddf7197298315b6044e9131beee1142f899f9d2143cb7d41aa0b4b5",
+        "compatibility": "unverified"
+      },
+      "patches": [
+        {
+          "game": "red",
+          "file": "patches/RedRogue_2026-12-28_6ea865a2f_red_32c1744b.bps",
+          "crc32": "9f7fdd53"
+        },
+        {
+          "game": "blue",
+          "file": "patches/RedRogue_2026-12-28_6ea865a2f_blue_931785ea.bps",
+          "crc32": "d6da8a1a"
+        }
+      ]
+    },
+    {
       "id": "2026-12-25 a49d40c9",
       "label": "2026-12-25 a49d40c9",
       "date": "2026-12-25",
