@@ -1,6 +1,32 @@
 {
   "builds": [
     {
+      "id": "2026-12-28 198b6136f",
+      "label": "2026-12-28 198b6136f",
+      "date": "2026-12-28",
+      "notes": "• autoplay testing fixes, rare stage fix, SPC/ATK boost AI change, ATK boost move change,\n• Some Text Gaps RR-0064, Wrong Leader RR-0063, Hp Stat Exp Refresh fix\n• Music Track Updates\n• RR-0066 fixed random stairway that wasn't meant to be",
+      "testing": "RELEASE CANDIDATE 2",
+      "save": {
+        "schema": 31,
+        "rom_sha256": "241650f08ccc712ba2cb7f4c237d01578e43611c649968ea737245d7d9072330",
+        "converter": "save/save-convert-70ce7b2c1ddf.js",
+        "converter_sha256": "70ce7b2c1ddf7197298315b6044e9131beee1142f899f9d2143cb7d41aa0b4b5",
+        "compatibility": "unverified"
+      },
+      "patches": [
+        {
+          "game": "red",
+          "file": "patches/RedRogue_2026-12-28_198b6136f_red_41f3be7b.bps",
+          "crc32": "9f7fdd53"
+        },
+        {
+          "game": "blue",
+          "file": "patches/RedRogue_2026-12-28_198b6136f_blue_8551a555.bps",
+          "crc32": "d6da8a1a"
+        }
+      ]
+    },
+    {
       "id": "2026-12-28 6ea865a2f",
       "label": "2026-12-28 6ea865a2f",
       "date": "2026-12-28",
