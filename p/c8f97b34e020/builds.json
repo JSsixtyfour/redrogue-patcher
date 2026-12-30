@@ -1,6 +1,32 @@
 {
   "builds": [
     {
+      "id": "2026-12-30 2df0ecca5",
+      "label": "2026-12-30 2df0ecca5",
+      "date": "2026-12-30",
+      "notes": "• Trainer Card Continues to Wreak Havoc\n• AI Lair Fix, Swimmer Sprite Added\n• RR-0068 Fixing Key Items Lady Pause, Vanilla Text Fix, Cleanup\n• AI Lair Fix\n• Change of heart on Gym 8\n• Update schema_31.json",
+      "testing": "RELEASE CANDIDATE 3",
+      "save": {
+        "schema": 31,
+        "rom_sha256": "e9d0d917f49a2da92f32a962093940060a7b7cfab5f71bcb71038cbb22d83679",
+        "converter": "save/save-convert-70ce7b2c1ddf.js",
+        "converter_sha256": "70ce7b2c1ddf7197298315b6044e9131beee1142f899f9d2143cb7d41aa0b4b5",
+        "compatibility": "unverified"
+      },
+      "patches": [
+        {
+          "game": "red",
+          "file": "patches/RedRogue_2026-12-30_2df0ecca5_red_2f0b1b48.bps",
+          "crc32": "9f7fdd53"
+        },
+        {
+          "game": "blue",
+          "file": "patches/RedRogue_2026-12-30_2df0ecca5_blue_df8e2304.bps",
+          "crc32": "d6da8a1a"
+        }
+      ]
+    },
+    {
       "id": "2026-12-28 198b6136f",
       "label": "2026-12-28 198b6136f",
       "date": "2026-12-28",
