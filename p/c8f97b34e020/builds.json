@@ -1,6 +1,32 @@
 {
   "builds": [
     {
+      "id": "2026-12-30 2316ddfed",
+      "label": "2026-12-30 2316ddfed",
+      "date": "2026-12-30",
+      "notes": "• Fix for Enhanced Colors, Saves on GBC to DMG no longer crash\n• autoplay tooling\n• Vanilla Freeze Bug Fix\n• Rare No Guard Frozen Issue Fix\n• Pokemart Pricing Issues Fixes\n• The Great Dorm TV Fix of 2026",
+      "testing": "RELEASE CANDIDATE 4",
+      "save": {
+        "schema": 31,
+        "rom_sha256": "29133bea1713bf0b0c6b644601ee3b4a9a96929d64e97d2e1996154d5e193927",
+        "converter": "save/save-convert-70ce7b2c1ddf.js",
+        "converter_sha256": "70ce7b2c1ddf7197298315b6044e9131beee1142f899f9d2143cb7d41aa0b4b5",
+        "compatibility": "unverified"
+      },
+      "patches": [
+        {
+          "game": "red",
+          "file": "patches/RedRogue_2026-12-30_2316ddfed_red_5cfd0dd9.bps",
+          "crc32": "9f7fdd53"
+        },
+        {
+          "game": "blue",
+          "file": "patches/RedRogue_2026-12-30_2316ddfed_blue_8224b93f.bps",
+          "crc32": "d6da8a1a"
+        }
+      ]
+    },
+    {
       "id": "2026-12-30 2df0ecca5",
       "label": "2026-12-30 2df0ecca5",
       "date": "2026-12-30",
