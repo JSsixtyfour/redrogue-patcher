@@ -1,6 +1,32 @@
 {
   "builds": [
     {
+      "id": "2026-12-31 62e07241f",
+      "label": "2026-12-31 62e07241f",
+      "date": "2026-12-31",
+      "notes": "• Nightly Testing Fixes\n• 60fps ledge hopping bug fix Part 2\n• Dorm PC Access Change\n• Minor Smoke Fix\n• Close sprite SRAM after intro and victory portraits\n• HP DV Fix, Turn Rewind Reuse Prevent, Autoplay fixes\n• M Gene Could lower stats in rare situations, fixed\n• Diglet's Cave strikes back",
+      "testing": "RELEASE CANDIDATE 5",
+      "save": {
+        "schema": 31,
+        "rom_sha256": "5800831022af0b2217ee58407e4528b5d7caba7c6baee26f937066615171356c",
+        "converter": "save/save-convert-70ce7b2c1ddf.js",
+        "converter_sha256": "70ce7b2c1ddf7197298315b6044e9131beee1142f899f9d2143cb7d41aa0b4b5",
+        "compatibility": "unverified"
+      },
+      "patches": [
+        {
+          "game": "red",
+          "file": "patches/RedRogue_2026-12-31_62e07241f_red_eb890872.bps",
+          "crc32": "9f7fdd53"
+        },
+        {
+          "game": "blue",
+          "file": "patches/RedRogue_2026-12-31_62e07241f_blue_bd57ed92.bps",
+          "crc32": "d6da8a1a"
+        }
+      ]
+    },
+    {
       "id": "2026-12-30 2316ddfed",
       "label": "2026-12-30 2316ddfed",
       "date": "2026-12-30",
