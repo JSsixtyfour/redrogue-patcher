@@ -1,6 +1,32 @@
 {
   "builds": [
     {
+      "id": "2027-01-01 f89cb4b3d",
+      "label": "2027-01-01 f89cb4b3d",
+      "date": "2027-01-01",
+      "notes": "• Guard text-close color transfers on DMG and SGB after loading CGB saves\n• Prize Money Overflow Fix\n• No Turning Back Audit\n• Endless Mode Overflow Fixes, Super Transform Fix\n• Porting a Missing Yellow Follower Function\n• Smoke Tests Related to Yellow Port\n• Smoke Tests",
+      "testing": "",
+      "save": {
+        "schema": 31,
+        "rom_sha256": "776e8215d4c5aa0f510cf8fe0151c2e070e2bbf6e59f550e82da12dcb0a5bfb6",
+        "converter": "save/save-convert-70ce7b2c1ddf.js",
+        "converter_sha256": "70ce7b2c1ddf7197298315b6044e9131beee1142f899f9d2143cb7d41aa0b4b5",
+        "compatibility": "unverified"
+      },
+      "patches": [
+        {
+          "game": "red",
+          "file": "patches/RedRogue_2027-01-01_f89cb4b3d_red_6d2cc013.bps",
+          "crc32": "9f7fdd53"
+        },
+        {
+          "game": "blue",
+          "file": "patches/RedRogue_2027-01-01_f89cb4b3d_blue_043e74b4.bps",
+          "crc32": "d6da8a1a"
+        }
+      ]
+    },
+    {
       "id": "2026-12-31 62e07241f",
       "label": "2026-12-31 62e07241f",
       "date": "2026-12-31",
